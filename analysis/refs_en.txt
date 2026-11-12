@@ -1,0 +1,28 @@
+Rotolo, D.; Hicks, D.; Martin, B.R. What Is an Emerging Technology? Res. Policy 2015, 44, 1827–1843. https://doi.org/10.1016/j.respol.2015.06.006
+Wang, G.; Wu, R. A Multi-Source Data Fusion Framework for Emerging Technology Topic Identification: Integrating Publications, Patents, and GitHub Open-Source Data. Systems 2026, 14, 1040. https://doi.org/10.3390/systems14091040
+Pan, M.-J.; Randall, C.A. A Brief Introduction to Ceramic Capacitors. IEEE Electr. Insul. Mag. 2010, 26, 44–50. https://doi.org/10.1109/MEI.2010.5482787
+Wang, G.; Lu, Z.; Li, Y.; Li, L.; Ji, H.; Feteira, A.; Zhou, D.; Wang, D.; Zhang, S.; Reaney, I.M. Electroceramics for High-Energy Density Capacitors: Current Status and Future Perspectives. Chem. Rev. 2021, 121, 6124–6172. https://doi.org/10.1021/acs.chemrev.0c01264
+Saito, Y.; Takao, H.; Tani, T.; Nonoyama, T.; Takatori, K.; Homma, T.; Nagaya, T.; Nakamura, M. Lead-Free Piezoceramics. Nature 2004, 432, 84–87. https://doi.org/10.1038/nature03028
+Rödel, J.; Jo, W.; Seifert, K.T.P.; Anton, E.-M.; Granzow, T.; Damjanovic, D. Perspective on the Development of Lead-Free Piezoceramics. J. Am. Ceram. Soc. 2009, 92, 1153–1177. https://doi.org/10.1111/j.1551-2916.2009.03061.x
+Sebastian, M.T.; Ubic, R.; Jantunen, H. Low-Loss Dielectric Ceramic Materials and Their Properties. Int. Mater. Rev. 2015, 60, 392–412. https://doi.org/10.1179/1743280415Y.0000000007
+Mowery, D.; Rosenberg, N. The Influence of Market Demand upon Innovation: A Critical Review of Some Recent Empirical Studies. Res. Policy 1979, 8, 102–153. https://doi.org/10.1016/0048-7333(79)90019-2
+Dosi, G. Technological Paradigms and Technological Trajectories. Res. Policy 1982, 11, 147–162. https://doi.org/10.1016/0048-7333(82)90016-6
+Small, H.; Boyack, K.W.; Klavans, R. Identifying Emerging Topics in Science and Technology. Res. Policy 2014, 43, 1450–1467. https://doi.org/10.1016/j.respol.2014.02.005
+Blei, D.M.; Ng, A.Y.; Jordan, M.I. Latent Dirichlet Allocation. J. Mach. Learn. Res. 2003, 3, 993–1022. Available online: https://www.jmlr.org/papers/v3/blei03a.html (accessed on 8 November 2026).
+Grootendorst, M. BERTopic: Neural Topic Modeling with a Class-Based TF-IDF Procedure. arXiv 2022, arXiv:2203.05794. https://doi.org/10.48550/arXiv.2203.05794
+Reimers, N.; Gurevych, I. Sentence-BERT: Sentence Embeddings Using Siamese BERT-Networks. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), Hong Kong, China, 3–7 November 2019; pp. 3980–3990. https://doi.org/10.18653/v1/D19-1410
+McInnes, L.; Healy, J.; Melville, J. UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction. arXiv 2018, arXiv:1802.03426. https://doi.org/10.48550/arXiv.1802.03426
+Campello, R.J.G.B.; Moulavi, D.; Sander, J. Density-Based Clustering Based on Hierarchical Density Estimates. In Advances in Knowledge Discovery and Data Mining (PAKDD 2013); Lecture Notes in Computer Science; Springer: Berlin/Heidelberg, Germany, 2013; pp. 160–172. https://doi.org/10.1007/978-3-642-37456-2_14
+Shannon, C.E. A Mathematical Theory of Communication. Bell Syst. Tech. J. 1948, 27, 379–423. https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
+Zou, Z.; Yun, Y.; Sun, J. Entropy Method for Determination of Weight of Evaluating Indicators in Fuzzy Synthetic Evaluation for Water Quality Assessment. J. Environ. Sci. 2006, 18, 1020–1023. https://doi.org/10.1016/S1001-0742(06)60032-6
+Jenks, G.F. The Data Model Concept in Statistical Mapping. Int. Yearb. Cartogr. 1967, 7, 186–190.
+Narin, F.; Hamilton, K.S.; Olivastro, D. The Increasing Linkage between U.S. Technology and Public Science. Res. Policy 1997, 26, 317–330. https://doi.org/10.1016/S0048-7333(97)00013-9
+Meyer, M. Does Science Push Technology? Patents Citing Scientific Literature. Res. Policy 2000, 29, 409–434. https://doi.org/10.1016/S0048-7333(99)00040-2
+Priem, J.; Piwowar, H.; Orr, R. OpenAlex: A Fully-Open Index of Scholarly Works, Authors, Venues, Institutions, and Concepts. arXiv 2022, arXiv:2205.01833. https://doi.org/10.48550/arXiv.2205.01833
+Finardi, U. Time Relations between Scientific Production and Patenting of Knowledge: The Case of Nanotechnologies. Scientometrics 2011, 89, 37–50. https://doi.org/10.1007/s11192-011-0443-5
+Ahmadpoor, M.; Jones, B.F. The Dual Frontier: Patented Inventions and Prior Scientific Advance. Science 2017, 357, 583–587. https://doi.org/10.1126/science.aam9527
+Marx, M.; Fuegi, A. Reliance on Science: Worldwide Front-Page Patent Citations to Scientific Articles. Strateg. Manag. J. 2020, 41, 1572–1594. https://doi.org/10.1002/smj.3145
+Porter, A.L.; Garner, J.; Carley, S.F.; Newman, N.C. Emergence Scoring to Identify Frontier R&D Topics and Key Players. Technol. Forecast. Soc. Change 2019, 146, 628–643. https://doi.org/10.1016/j.techfore.2018.04.016
+Ranaei, S.; Suominen, A.; Porter, A.; Carley, S. Evaluating Technological Emergence Using Text Analytics: Two Case Technologies and Three Approaches. Scientometrics 2020, 122, 215–247. https://doi.org/10.1007/s11192-019-03275-w
+Shibata, N.; Kajikawa, Y.; Sakata, I. Detecting Potential Technological Fronts by Comparing Scientific Papers and Patents. Foresight 2011, 13, 51–60. https://doi.org/10.1108/14636681111170211
+Visser, M.; van Eck, N.J.; Waltman, L. Large-Scale Comparison of Bibliographic Data Sources: Scopus, Web of Science, Dimensions, Crossref, and Microsoft Academic. Quant. Sci. Stud. 2021, 2, 20–41. https://doi.org/10.1162/qss_a_00112

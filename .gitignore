@@ -1,0 +1,11 @@
+# superseded submission package
+旧版勿用*/
+# Office lock files and caches
+~$*
+__pycache__/
+*.pyc
+# licensed or bulky inputs never belong here
+*.npy
+*.pkl
+data/
+cache/
